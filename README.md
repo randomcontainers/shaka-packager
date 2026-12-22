@@ -188,7 +188,7 @@ Shaka Packager attaches prebuilt binaries to its releases but no source archive 
 
 ## Updates
 
-The project checks the releases of [shaka-project/shaka-packager](https://github.com/shaka-project/shaka-packager/releases) every 15 minutes. A release is picked up once it is 24 hours old. The new version and the commit of its tag are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
+The project checks the releases of [shaka-project/shaka-packager](https://github.com/shaka-project/shaka-packager/releases) several times a day. A release is picked up once it is 24 hours old. The new version and the commit of its tag are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes, the default ones when a new FFmpeg image is published, and all of them at least every 7 days, so distro security fixes reach the current tags. The bundled libraries, curl, Mbed TLS and libxml2 among them, change only with a new Shaka Packager release, and image scanners do not report their advisories.
 
